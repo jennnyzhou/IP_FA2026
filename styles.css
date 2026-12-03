@@ -193,3 +193,28 @@ a {
   padding-bottom: 20px;
 }
 
+
+.creative-inquiry {
+    width: 200px;
+    height: 100px;
+    background-color: #f2f1df;
+    border: 5px solid #c4dbff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-left: 10vw;
+    margin-top: 88vh;
+    rotate: -15deg;
+    position: absolute;
+}
+
+.time-capsule h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 400;
+    font-size: 20px;
+    letter-spacing: -1px;
+    line-height: 0.8;
+    color: rgb(255, 140, 32);
+}

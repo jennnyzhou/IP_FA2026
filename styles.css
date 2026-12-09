@@ -204,13 +204,13 @@ a {
     align-items: center;
     justify-content: center;
     text-align: center;
-    margin-left: 10vw;
-    margin-top: 88vh;
+    margin-left: 40vw;
+    margin-top: 60vh;
     rotate: -15deg;
     position: absolute;
 }
 
-.time-capsule h1 {
+.creative-inquiry h1 {
     font-family: Arial, Helvetica, sans-serif;
     font-weight: 400;
     font-size: 20px;
@@ -218,3 +218,4 @@ a {
     line-height: 0.8;
     color: rgb(255, 140, 32);
 }
+
